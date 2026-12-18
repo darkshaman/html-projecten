@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <title>Mijn bordspellen</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220; --panel: #121e30; --panel2: #18263b;
+      --text: #edf3fb; --muted: #9aabc1; --line: #293950;
+      --accent: #8bd3c7; --gold: #f4c76b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      background: radial-gradient(ellipse at 15% 0%, #1b3550 0, transparent 38%), var(--bg);
+      font: 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1180px, calc(100% - 36px)); margin: 0 auto; padding: 44px 0 64px; }
+    header { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:28px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.72rem; font-weight:800; }
+    h1 { margin:.25rem 0 .35rem; font-size:clamp(2rem,5vw,3.35rem); line-height:1.05; letter-spacing:-.045em; }
+    .intro { color:var(--muted); margin:0; max-width:620px; }
+    .count-pill { border:1px solid var(--line); background:#142338; padding:10px 15px; border-radius:999px; white-space:nowrap; color:var(--accent); font-weight:700; }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:26px 0; }
+    .stat { background:linear-gradient(145deg,#17283d,#111d2e); border:1px solid var(--line); border-radius:16px; padding:17px 19px; }
+    .stat strong { display:block; font-size:1.55rem; letter-spacing:-.03em; }
+    .stat span { color:var(--muted); font-size:.82rem; }
+    .filters { background:rgba(18,30,48,.92); border:1px solid var(--line); border-radius:18px; padding:18px; margin-bottom:22px; }
+    .filter-grid { display:grid; grid-template-columns:2fr repeat(4,1fr); gap:12px; }
+    label { display:block; color:var(--muted); font-size:.75rem; font-weight:700; margin:0 0 6px 2px; }
+    input, select {
+      width:100%; min-width:0; border:1px solid var(--line); border-radius:10px;
+      background:#0d1828; color:var(--text); padding:11px 12px; font:inherit; outline:none;
+    }
+    input:focus,select:focus { border-color:var(--accent); box-shadow:0 0 0 3px #8bd3c71c; }
+    .filter-bottom { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:14px; }
+    .result-label { color:var(--muted); font-size:.85rem; }
+    button { border:1px solid var(--line); background:var(--panel2); color:var(--text); padding:9px 13px; border-radius:9px; font:inherit; cursor:pointer; }
+    button:hover { border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .game { position:relative; overflow:hidden; background:linear-gradient(150deg,#17283d,#111c2c 72%); border:1px solid var(--line); border-radius:18px; padding:21px; display:flex; flex-direction:column; min-height:290px; }
+    .game:before { content:""; position:absolute; width:150px; height:150px; right:-80px; top:-80px; border-radius:50%; background:#8bd3c710; pointer-events:none; }
+    .game-top { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; }
+    .game h2 { margin:0; font-size:1.24rem; line-height:1.25; letter-spacing:-.02em; }
+    .year { color:var(--muted); font-size:.82rem; margin-top:5px; }
+    .rating { color:var(--gold); font-weight:800; font-size:1.05rem; white-space:nowrap; }
+    .rating small { color:var(--muted); font-size:.68rem; font-weight:600; }
+    .facts { display:flex; flex-wrap:wrap; gap:8px 15px; color:#c6d3e2; font-size:.85rem; margin:18px 0 14px; }
+    .facts span { white-space:nowrap; }
+    .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:4px; }
+    .tag { color:#b9e8df; background:#8bd3c714; border:1px solid #8bd3c72a; padding:4px 8px; border-radius:999px; font-size:.72rem; }
+    .mechanics { color:var(--muted); font-size:.78rem; margin:13px 0 0; }
+    .game-footer { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); margin-top:16px; padding-top:13px; color:var(--muted); font-size:.78rem; }
+    .bgg { color:var(--accent); text-decoration:none; font-weight:750; }
+    .bgg:hover { text-decoration:underline; }
+    .empty,.error { padding:34px; text-align:center; color:var(--muted); background:var(--panel); border:1px solid var(--line); border-radius:16px; }
+    .error { color:#ffb4a9; }
+    footer { color:#71839b; text-align:center; font-size:.75rem; margin-top:30px; }
+    @media (max-width:850px) { .filter-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .search-field { grid-column:1/-1; } }
+    @media (max-width:620px) {
+      .wrap { width:min(100% - 24px, 560px); padding-top:30px; }
+      header { align-items:flex-start; flex-direction:column; gap:12px; }
+      .stats { gap:8px; } .stat { padding:13px; } .stat strong { font-size:1.25rem; }
+      .grid { grid-template-columns:1fr; } .filter-grid { grid-template-columns:1fr 1fr; }
+      .search-field { grid-column:1/-1; } .filter-bottom { align-items:flex-start; flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">De spellenkast</div>
+        <h1>Mijn bordspellen</h1>
+        <p class="intro">Een overzicht van mijn collectie. Zoek, filter en ontdek wat op tafel kan.</p>
+      </div>
+      <div class="count-pill" id="collection-count">Collectie laden…</div>
+    </header>
+
+    <section class="stats" aria-label="Collectiestatistieken">
+      <div class="stat"><strong id="stat-games">—</strong><span>Spellen in collectie</span></div>
+      <div class="stat"><strong id="stat-rating">—</strong><span>Gemiddelde BGG-score</span></div>
+      <div class="stat"><strong id="stat-players">—</strong><span>Spellen voor 4+ spelers</span></div>
+    </section>
+
+    <section class="filters" aria-label="Filters">
+      <div class="filter-grid">
+        <div class="search-field">
+          <label for="search">Zoeken</label>
+          <input id="search" type="search" placeholder="Zoek op naam, genre of mechanisme…">
+        </div>
+        <div>
+          <label for="players">Aantal spelers</label>
+          <select id="players">
+            <option value="">Alle aantallen</option>
+            <option value="1">1 speler</option><option value="2">2 spelers</option>
+            <option value="3">3 spelers</option><option value="4">4 spelers</option>
+            <option value="5">5 spelers</option><option value="6">6 spelers</option>
+          </select>
+        </div>
+        <div>
+          <label for="genre">Genre</label>
+          <select id="genre"><option value="">Alle genres</option></select>
+        </div>
+        <div>
+          <label for="max-time">Max. speelduur</label>
+          <select id="max-time">
+            <option value="">Geen limiet</option><option value="45">45 min</option>
+            <option value="60">60 min</option><option value="90">90 min</option>
+            <option value="120">120 min</option><option value="180">180 min</option>
+          </select>
+        </div>
+        <div>
+          <label for="sort">Sorteren op</label>
+          <select id="sort">
+            <option value="rating">BGG-score (hoog → laag)</option>
+            <option value="name">Naam (A → Z)</option>
+            <option value="year">Uitgiftejaar (nieuw → oud)</option>
+            <option value="weight">Complexiteit (hoog → laag)</option>
+            <option value="time">Speelduur (kort → lang)</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-bottom">
+        <span class="result-label" id="result-count" aria-live="polite"></span>
+        <button id="reset" type="button">Wis filters</button>
+      </div>
+    </section>
+
+    <section class="grid" id="games" aria-live="polite"></section>
+    <footer>Gegevens uit BoardGameGeek · Scores en complexiteit kunnen wijzigen.</footer>
+  </main>
+
+  <script>
+    const DATA_URL = "./data/games.json";
+    let games = [];
+    const $ = (id) => document.getElementById(id);
+    const fmt = (n) => Number(n).toFixed(1).replace(".", ",");
+
+    function fillGenres() {
+      const genres = [...new Set(games.flatMap(g => g.genres || []))].sort((a,b) => a.localeCompare(b, "nl"));
+      $("genre").innerHTML = '<option value="">Alle genres</option>' +
+        genres.map(g => '<option value="' + escapeHtml(g) + '">' + escapeHtml(g) + '</option>').join("");
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, c => ({
+        "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+      })[c]);
+    }
+
+    function renderStats() {
+      $("stat-games").textContent = games.length;
+      const rated = games.filter(g => Number.isFinite(g.bggRating));
+      $("stat-rating").textContent = rated.length ? fmt(rated.reduce((s,g) => s + g.bggRating, 0) / rated.length) : "—";
+      $("stat-players").textContent = games.filter(g => g.maxPlayers >= 4).length;
+      $("collection-count").textContent = games.length + (games.length === 1 ? " spel" : " spellen");
+    }
+
+    function getFilteredGames() {
+      const q = $("search").value.trim().toLocaleLowerCase("nl");
+      const players = Number($("players").value);
+      const genre = $("genre").value;
+      const maxTime = Number($("max-time").value);
+      const sort = $("sort").value;
+      const result = games.filter(g => {
+        const haystack = [g.name, ...(g.genres || []), ...(g.mechanics || [])].join(" ").toLocaleLowerCase("nl");
+        const time = g.playingTimeMinutes?.max ?? g.playingTimeMinutes?.min ?? 0;
+        return (!q || haystack.includes(q)) &&
+          (!players || (g.minPlayers <= players && g.maxPlayers >= players)) &&
+          (!genre || (g.genres || []).includes(genre)) &&
+          (!maxTime || time <= maxTime);
+      });
+      result.sort((a,b) => {
+        if (sort === "name") return a.name.localeCompare(b.name, "nl");
+        if (sort === "year") return (b.yearPublished || 0) - (a.yearPublished || 0);
+        if (sort === "weight") return (b.complexity || 0) - (a.complexity || 0);
+        if (sort === "time") return (a.playingTimeMinutes?.max || 0) - (b.playingTimeMinutes?.max || 0);
+        return (b.bggRating || 0) - (a.bggRating || 0);
+      });
+      return result;
+    }
+
+    function gameCard(g) {
+      const duration = g.playingTimeMinutes || {};
+      const timeText = duration.min && duration.max && duration.min !== duration.max
+        ? duration.min + "–" + duration.max + " min"
+        : (duration.max || duration.min || "—") + " min";
+      const genres = (g.genres || []).map(x => '<span class="tag">' + escapeHtml(x) + '</span>').join("");
+      const mechanics = (g.mechanics || []).slice(0,4).map(escapeHtml).join(" · ");
+      return '<article class="game">' +
+        '<div class="game-top"><div><h2>' + escapeHtml(g.name) + '</h2><div class="year">' + escapeHtml(g.yearPublished || "Jaar onbekend") + '</div></div>' +
+        '<div class="rating">★ ' + (Number.isFinite(g.bggRating) ? fmt(g.bggRating) : "—") + '<br><small>BGG-score</small></div></div>' +
+        '<div class="facts"><span>♟ ' + g.minPlayers + '–' + g.maxPlayers + ' spelers</span><span>◷ ' + timeText + '</span><span>⌂ Vanaf ' + (g.minAge || "—") + ' jaar</span>' +
+        (Number.isFinite(g.complexity) ? '<span>◆ Gewicht ' + fmt(g.complexity) + '/5</span>' : '') + '</div>' +
+        '<div class="tags">' + genres + '</div>' +
+        (mechanics ? '<p class="mechanics">' + mechanics + '</p>' : '') +
+        '<div class="game-footer"><span>BGG #'+ escapeHtml(g.bggId || g.id || "—") + '</span><a class="bgg" href="' + escapeHtml(g.bggUrl || "#") + '" target="_blank" rel="noopener noreferrer">Bekijk op BGG ↗</a></div>' +
+        '</article>';
+    }
+
+    function render() {
+      const filtered = getFilteredGames();
+      $("result-count").textContent = filtered.length + " van " + games.length + " spellen";
+      $("games").innerHTML = filtered.length
+        ? filtered.map(gameCard).join("")
+        : '<div class="empty" style="grid-column:1/-1">Geen spellen gevonden. Pas je filters aan.</div>';
+    }
+
+    async function init() {
+      try {
+        const response = await fetch(DATA_URL, { cache: "no-store" });
+        if (!response.ok) throw new Error("JSON-bestand niet gevonden (" + response.status + ")");
+        const data = await response.json();
+        games = Array.isArray(data.games) ? data.games : [];
+        fillGenres(); renderStats(); render();
+      } catch (error) {
+        $("collection-count").textContent = "Laden mislukt";
+        $("games").innerHTML = '<div class="error" style="grid-column:1/-1">De collectie kon niet worden geladen. Controleer of <code>data/games.json</code> bestaat en of je de pagina via GitHub Pages of een lokale webserver opent.<br><br>' + escapeHtml(error.message) + '</div>';
+        $("result-count").textContent = "";
+      }
+    }
+
+    ["search","players","genre","max-time","sort"].forEach(id => {
+      $(id).addEventListener(id === "search" ? "input" : "change", render);
+    });
+    $("reset").addEventListener("click", () => {
+      $("search").value = ""; $("players").value = ""; $("genre").value = "";
+      $("max-time").value = ""; $("sort").value = "rating"; render();
+    });
+    init();
+  </script>
+</body>
+</html>
