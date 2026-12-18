@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "source": "BoardGameGeek",
+  "sourceNote": "BGG-gegevens zijn momentopnames; score en complexiteit kunnen veranderen.",
+  "games": [
+    {
+      "id": 312484,
+      "name": "Lost Ruins of Arnak",
+      "displayName": "Lost Ruins of Arnak",
+      "yearPublished": 2020,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTimeMinutes": {
+        "min": 30,
+        "max": 120
+      },
+      "minAge": 12,
+      "bggRating": 8.1,
+      "complexity": 2.94,
+      "genres": [
+        "Avontuur",
+        "Kaartspel",
+        "Exploratie",
+        "Fantasy"
+      ],
+      "mechanics": [
+        "Deckbuilding",
+        "Worker placement",
+        "Resource management",
+        "Exploratie"
+      ],
+      "bggUrl": "https://boardgamegeek.com/boardgame/312484/lost-ruins-of-arnak",
+      "bggId": 312484
+    },
+    {
+      "id": 414317,
+      "name": "Harmonies",
+      "yearPublished": 2024,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTimeMinutes": {
+        "min": 30,
+        "max": 45
+      },
+      "minAge": 10,
+      "bggRating": 8,
+      "complexity": 2.01,
+      "genres": [
+        "Abstract",
+        "Familie"
+      ],
+      "mechanics": [
+        "Patroon bouwen",
+        "Tegels leggen",
+        "Ruimtelijke puzzel"
+      ],
+      "bggUrl": "https://boardgamegeek.com/boardgame/414317/harmonies",
+      "bggId": 414317
+    },
+    {
+      "id": 103343,
+      "name": "A Game of Thrones: The Board Game (Second Edition)",
+      "yearPublished": 2011,
+      "minPlayers": 3,
+      "maxPlayers": 6,
+      "playingTimeMinutes": {
+        "min": 120,
+        "max": 240
+      },
+      "minAge": 14,
+      "bggRating": 7.5,
+      "complexity": 3.74,
+      "genres": [
+        "Fantasy",
+        "Politiek",
+        "Strategie",
+        "Oorlog"
+      ],
+      "mechanics": [
+        "Area majority",
+        "Area movement",
+        "Negotiation",
+        "Hand management",
+        "Variable player powers"
+      ],
+      "bggUrl": "https://boardgamegeek.com/boardgame/103343/a-game-of-thrones-the-board-game-second-edition",
+      "bggId": 103343
+    },
+    {
+      "id": 391137,
+      "name": "Galactic Cruise",
+      "yearPublished": 2025,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 150
+      },
+      "minAge": 14,
+      "bggRating": 8.3,
+      "complexity": 3.99,
+      "genres": [
+        "Sciencefiction",
+        "Strategie",
+        "Economic"
+      ],
+      "mechanics": [
+        "Worker placement",
+        "Resource management",
+        "Engine building"
+      ],
+      "bggUrl": "https://boardgamegeek.com/boardgame/391137/galactic-cruise",
+      "bggId": 391137
+    }
+  ]
+}
