@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "BoardGameGeek",
-  "sourceNote": "BGG-gegevens zijn momentopnames; score en complexiteit kunnen veranderen.",
+  "sourceNote": "BoardGameGeek-metadata en ratings zijn momentopnames; BGG-score en complexiteit kunnen veranderen. Speelduur en minimumleeftijd kunnen de door de eigenaar opgegeven waarden zijn.",
   "games": [
     {
       "id": 312484,
@@ -113,56 +113,75 @@
       "bggId": 391137
     },
     {
-      "id": "terra-mystica",
+      "id": 120677,
       "name": "Terra Mystica",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 150,
         "max": 150
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 120677,
+      "yearPublished": 2012,
+      "bggUrl": "https://boardgamegeek.com/boardgame/120677",
+      "bggRating": 8,
+      "complexity": 3.97
     },
     {
-      "id": "expeditions",
+      "id": 379078,
       "name": "Expeditions",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 379078,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/379078",
+      "bggRating": 7.6,
+      "complexity": 3.07
     },
     {
-      "id": "seti",
+      "id": 418059,
       "name": "SETI",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 150,
         "max": 150
       },
       "minAge": 14,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 418059,
+      "yearPublished": 2024,
+      "bggUrl": "https://boardgamegeek.com/boardgame/418059",
+      "complexity": 3.84
     },
     {
-      "id": "underwater-cities",
+      "id": 247763,
       "name": "Underwater Cities",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 150,
         "max": 150
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 247763,
+      "yearPublished": 2018,
+      "bggUrl": "https://boardgamegeek.com/boardgame/247763",
+      "bggRating": 8,
+      "complexity": 3.59
     },
     {
       "id": "reizigers",
@@ -178,194 +197,266 @@
       "mechanics": []
     },
     {
-      "id": "wingspan",
+      "id": 266192,
       "name": "Wingspan",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 266192,
+      "yearPublished": 2019,
+      "bggUrl": "https://boardgamegeek.com/boardgame/266192",
+      "bggRating": 8,
+      "complexity": 2.48
     },
     {
-      "id": "everdell",
+      "id": 199792,
       "name": "Everdell",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 199792,
+      "yearPublished": 2018,
+      "bggUrl": "https://boardgamegeek.com/boardgame/199792",
+      "bggRating": 8,
+      "complexity": 2.84
     },
     {
-      "id": "theetuin",
+      "id": 422042,
       "name": "Theetuin",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 120,
         "max": 120
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 422042,
+      "yearPublished": 2024,
+      "bggUrl": "https://boardgamegeek.com/boardgame/422042",
+      "bggRating": 7.5,
+      "complexity": 3.09
     },
     {
-      "id": "the-isle-of-cats",
+      "id": 281259,
       "name": "The Isle of Cats",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 8,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 281259,
+      "yearPublished": 2019,
+      "bggUrl": "https://boardgamegeek.com/boardgame/281259"
     },
     {
-      "id": "everdell-farshore",
+      "id": 394106,
       "name": "Everdell Farshore",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 394106,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/394106"
     },
     {
-      "id": "botanicus",
+      "id": 413260,
       "name": "Botanicus",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 60,
         "max": 60
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 413260,
+      "yearPublished": 2024,
+      "bggUrl": "https://boardgamegeek.com/boardgame/413260",
+      "bggRating": 7.4,
+      "complexity": 2.44
     },
     {
-      "id": "the-quest-for-el-dorado",
+      "id": 217372,
       "name": "The Quest for El Dorado",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 217372,
+      "yearPublished": 2017,
+      "bggUrl": "https://boardgamegeek.com/boardgame/217372",
+      "bggRating": 7.7,
+      "complexity": 1.94
     },
     {
-      "id": "legends-of-andor",
+      "id": 127398,
       "name": "Legends of Andor",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 127398,
+      "yearPublished": 2012,
+      "bggUrl": "https://boardgamegeek.com/boardgame/127398",
+      "bggRating": 7.1,
+      "complexity": 2.77
     },
     {
-      "id": "mycelia",
+      "id": 392023,
       "name": "Mycelia",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 392023,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/392023",
+      "complexity": 1.88
     },
     {
-      "id": "gloomies",
+      "id": 433386,
       "name": "Gloomies",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 433386,
+      "yearPublished": 2025,
+      "bggUrl": "https://boardgamegeek.com/boardgame/433386",
+      "complexity": 1.78
     },
     {
-      "id": "ticket-to-ride",
+      "id": 9209,
       "name": "Ticket to Ride",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 5,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 9209,
+      "yearPublished": 2004,
+      "bggUrl": "https://boardgamegeek.com/boardgame/9209",
+      "bggRating": 7.4,
+      "complexity": 1.82
     },
     {
-      "id": "railroad-ink-yellow-edition-arcade",
+      "id": 306882,
       "name": "Railroad Ink: Yellow Edition + Arcade",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 306882,
+      "yearPublished": 2021,
+      "bggUrl": "https://boardgamegeek.com/boardgame/306882"
     },
     {
-      "id": "it-s-a-wonderful-kingdom",
+      "id": 327711,
       "name": "It's a Wonderful Kingdom",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 2,
       "playingTimeMinutes": {
         "min": 60,
         "max": 60
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 327711,
+      "yearPublished": 2021,
+      "bggUrl": "https://boardgamegeek.com/boardgame/327711",
+      "bggRating": 7,
+      "complexity": 2.61
     },
     {
-      "id": "beyond-the-sun",
+      "id": 317985,
       "name": "Beyond the Sun",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 120,
         "max": 120
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 317985,
+      "yearPublished": 2020,
+      "bggUrl": "https://boardgamegeek.com/boardgame/317985",
+      "bggRating": 7.9,
+      "complexity": 3.16
     },
     {
-      "id": "forest-shuffle",
+      "id": 391163,
       "name": "Forest Shuffle",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 75,
         "max": 75
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 391163,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/391163",
+      "bggRating": 7.7,
+      "complexity": 2.23
     },
     {
-      "id": "cascadia",
+      "id": 295947,
       "name": "Cascadia",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 60,
         "max": 60
       },
       "minAge": 8,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 295947,
+      "yearPublished": 2021,
+      "bggUrl": "https://boardgamegeek.com/boardgame/295947",
+      "bggRating": 7.9,
+      "complexity": 1.84
     },
     {
       "id": "het-rode-paleis",
@@ -381,180 +472,239 @@
       "mechanics": []
     },
     {
-      "id": "maple-valley",
+      "id": 361958,
       "name": "Maple Valley",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 361958,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/361958"
     },
     {
-      "id": "rise-of-tribes",
+      "id": 239100,
       "name": "Rise of Tribes",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 120,
         "max": 120
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 239100,
+      "yearPublished": 2018,
+      "bggUrl": "https://boardgamegeek.com/boardgame/239100"
     },
     {
-      "id": "everdell-junior",
+      "id": 375852,
       "name": "Everdell Junior",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 375852,
+      "yearPublished": 2022,
+      "bggUrl": "https://boardgamegeek.com/boardgame/375852",
+      "bggRating": 7.5,
+      "complexity": 1.88
     },
     {
-      "id": "railroad-ink-red-edition-underground",
+      "id": 306883,
       "name": "Railroad Ink: Red Edition + Underground",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": null,
       "minAge": null,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 306883,
+      "yearPublished": 2021,
+      "bggUrl": "https://boardgamegeek.com/boardgame/306883"
     },
     {
-      "id": "comanauts",
+      "id": 256883,
       "name": "Comanauts",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 150,
         "max": 150
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 256883,
+      "yearPublished": 2019,
+      "bggUrl": "https://boardgamegeek.com/boardgame/256883",
+      "bggRating": 6.3,
+      "complexity": 2.67
     },
     {
-      "id": "hand-of-fate",
+      "id": 216381,
       "name": "Hand of Fate",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 120,
         "max": 120
       },
       "minAge": 14,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 216381,
+      "yearPublished": 2018,
+      "bggUrl": "https://boardgamegeek.com/boardgame/216381",
+      "bggRating": 7.2,
+      "complexity": 3.04
     },
     {
-      "id": "burggraven",
+      "id": 296151,
       "name": "Burggraven",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 150,
         "max": 150
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 296151,
+      "yearPublished": 2020,
+      "bggUrl": "https://boardgamegeek.com/boardgame/296151"
     },
     {
-      "id": "arcs",
+      "id": 359871,
       "name": "Arcs",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 150,
         "max": 150
       },
       "minAge": 14,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 359871,
+      "yearPublished": 2024,
+      "bggUrl": "https://boardgamegeek.com/boardgame/359871",
+      "bggRating": 8,
+      "complexity": 3.47
     },
     {
-      "id": "age-of-innovation",
+      "id": 383179,
       "name": "Age of Innovation",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 180,
         "max": 180
       },
       "minAge": 14,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 383179,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/383179",
+      "bggRating": 8.4,
+      "complexity": 4.26
     },
     {
-      "id": "the-witcher",
-      "name": "The Witcher",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "id": 331106,
+      "name": "The Witcher: Old World",
+      "minPlayers": 1,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 180,
         "max": 180
       },
       "minAge": 14,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 331106,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/331106",
+      "complexity": 2.88,
+      "displayName": "The Witcher: Old World"
     },
     {
-      "id": "maracaibo",
+      "id": 276025,
       "name": "Maracaibo",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 180,
         "max": 180
       },
       "minAge": 14,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 276025,
+      "yearPublished": 2019,
+      "bggUrl": "https://boardgamegeek.com/boardgame/276025"
     },
     {
-      "id": "istanbul",
+      "id": 148949,
       "name": "Istanbul",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 148949,
+      "yearPublished": 2014,
+      "bggUrl": "https://boardgamegeek.com/boardgame/148949",
+      "bggRating": 7.5,
+      "complexity": 2.58
     },
     {
-      "id": "founders",
-      "name": "Founders",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "id": 214032,
+      "name": "Founders of Gloomhaven",
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 150,
         "max": 150
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 214032,
+      "yearPublished": 2018,
+      "bggUrl": "https://boardgamegeek.com/boardgame/214032",
+      "displayName": "Founders of Gloomhaven"
     },
     {
-      "id": "sagrada",
+      "id": 199561,
       "name": "Sagrada",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 1,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 199561,
+      "yearPublished": 2017,
+      "bggUrl": "https://boardgamegeek.com/boardgame/199561",
+      "bggRating": 7.5,
+      "complexity": 1.92
     },
     {
       "id": "pixie-queen",
@@ -570,43 +720,57 @@
       "mechanics": []
     },
     {
-      "id": "dungeon-lords",
+      "id": 45315,
       "name": "Dungeon Lords",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 180,
         "max": 180
       },
       "minAge": 14,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 45315,
+      "yearPublished": 2009,
+      "bggUrl": "https://boardgamegeek.com/boardgame/45315",
+      "complexity": 3.58
     },
     {
-      "id": "meeple-land",
+      "id": 300683,
       "name": "Meeple Land",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 300683,
+      "yearPublished": 2020,
+      "bggUrl": "https://boardgamegeek.com/boardgame/300683",
+      "bggRating": 7.2,
+      "complexity": 1.91
     },
     {
-      "id": "memoir-44",
+      "id": 10630,
       "name": "Memoir '44",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 4,
       "playingTimeMinutes": {
         "min": 90,
         "max": 90
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 10630,
+      "yearPublished": 2004,
+      "bggUrl": "https://boardgamegeek.com/boardgame/10630",
+      "bggRating": 7.5,
+      "complexity": 2.27
     }
   ]
 }
