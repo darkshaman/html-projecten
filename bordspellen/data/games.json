@@ -184,19 +184,6 @@
       "complexity": 3.59
     },
     {
-      "id": "reizigers",
-      "name": "Reizigers",
-      "minPlayers": null,
-      "maxPlayers": null,
-      "playingTimeMinutes": {
-        "min": 105,
-        "max": 105
-      },
-      "minAge": 14,
-      "genres": [],
-      "mechanics": []
-    },
-    {
       "id": 266192,
       "name": "Wingspan",
       "minPlayers": 1,
@@ -677,23 +664,6 @@
       "bggUrl": "https://boardgamegeek.com/boardgame/148949",
       "bggRating": 7.5,
       "complexity": 2.58
-    },
-    {
-      "id": 214032,
-      "name": "Founders of Gloomhaven",
-      "minPlayers": 1,
-      "maxPlayers": 4,
-      "playingTimeMinutes": {
-        "min": 150,
-        "max": 150
-      },
-      "minAge": 12,
-      "genres": [],
-      "mechanics": [],
-      "bggId": 214032,
-      "yearPublished": 2018,
-      "bggUrl": "https://boardgamegeek.com/boardgame/214032",
-      "displayName": "Founders of Gloomhaven"
     },
     {
       "id": 199561,
