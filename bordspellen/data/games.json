@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "BoardGameGeek",
-  "sourceNote": "BoardGameGeek-metadata en ratings zijn momentopnames; BGG-score en complexiteit kunnen veranderen. Speelduur en minimumleeftijd kunnen de door de eigenaar opgegeven waarden zijn.",
+  "sourceNote": "BGG-metadata, ratings en complexiteit zijn momentopnames van 18 december 2026; waarden kunnen wijzigen. Speelduur en minimumleeftijd zijn aangevuld met BGG-gegevens waar beschikbaar.",
   "games": [
     {
       "id": 312484,
@@ -154,8 +154,8 @@
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 150,
-        "max": 150
+        "min": 40,
+        "max": 160
       },
       "minAge": 14,
       "genres": [],
@@ -163,7 +163,8 @@
       "bggId": 418059,
       "yearPublished": 2024,
       "bggUrl": "https://boardgamegeek.com/boardgame/418059",
-      "complexity": 3.84
+      "complexity": 3.85,
+      "bggRating": 8.4
     },
     {
       "id": 247763,
@@ -243,7 +244,7 @@
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 90,
+        "min": 60,
         "max": 90
       },
       "minAge": 8,
@@ -251,7 +252,9 @@
       "mechanics": [],
       "bggId": 281259,
       "yearPublished": 2019,
-      "bggUrl": "https://boardgamegeek.com/boardgame/281259"
+      "bggUrl": "https://boardgamegeek.com/boardgame/281259",
+      "bggRating": 7.6,
+      "complexity": 2.37
     },
     {
       "id": 394106,
@@ -259,15 +262,17 @@
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 90,
-        "max": 90
+        "min": 40,
+        "max": 80
       },
       "minAge": 10,
       "genres": [],
       "mechanics": [],
       "bggId": 394106,
       "yearPublished": 2023,
-      "bggUrl": "https://boardgamegeek.com/boardgame/394106"
+      "bggUrl": "https://boardgamegeek.com/boardgame/394106",
+      "bggRating": 7.8,
+      "complexity": 2.83
     },
     {
       "id": 413260,
@@ -322,28 +327,36 @@
       "name": "Mycelia",
       "minPlayers": 1,
       "maxPlayers": 4,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "playingTimeMinutes": {
+        "min": 45,
+        "max": 45
+      },
+      "minAge": 9,
       "genres": [],
       "mechanics": [],
       "bggId": 392023,
       "yearPublished": 2023,
       "bggUrl": "https://boardgamegeek.com/boardgame/392023",
-      "complexity": 1.88
+      "complexity": 1.88,
+      "bggRating": 7.4
     },
     {
       "id": 433386,
       "name": "Gloomies",
       "minPlayers": 2,
       "maxPlayers": 4,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "playingTimeMinutes": {
+        "min": 45,
+        "max": 60
+      },
+      "minAge": 10,
       "genres": [],
       "mechanics": [],
       "bggId": 433386,
       "yearPublished": 2025,
       "bggUrl": "https://boardgamegeek.com/boardgame/433386",
-      "complexity": 1.78
+      "complexity": 1.78,
+      "bggRating": 7.1
     },
     {
       "id": 9209,
@@ -365,8 +378,11 @@
       "name": "Railroad Ink Challenge: Shining Yellow Edition",
       "minPlayers": 1,
       "maxPlayers": 4,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "playingTimeMinutes": {
+        "min": 15,
+        "max": 30
+      },
+      "minAge": 8,
       "genres": [],
       "mechanics": [],
       "bggId": 306882,
@@ -377,9 +393,36 @@
         {
           "name": "Arcade Expansion Pack",
           "bggId": 320731,
-          "bggUrl": "https://boardgamegeek.com/boardgame/320731/railroad-ink-arcade-expansion-pack"
+          "bggUrl": "https://boardgamegeek.com/boardgame/320731/railroad-ink-arcade-expansion-pack",
+          "bggRating": 6.9,
+          "yearPublished": 2021,
+          "minPlayers": 1,
+          "maxPlayers": 4,
+          "playingTimeMinutes": {
+            "min": 15,
+            "max": 30
+          },
+          "minAge": 8,
+          "complexity": 2
+        },
+        {
+          "name": "Underground Expansion Pack",
+          "bggId": 320732,
+          "bggUrl": "https://boardgamegeek.com/boardgame/320732/railroad-ink-underground-expansion-pack",
+          "bggRating": 7.4,
+          "yearPublished": 2021,
+          "minPlayers": 1,
+          "maxPlayers": 4,
+          "playingTimeMinutes": {
+            "min": 15,
+            "max": 30
+          },
+          "minAge": 8,
+          "complexity": 2.5
         }
-      ]
+      ],
+      "bggRating": 7.4,
+      "complexity": 2
     },
     {
       "id": 327711,
@@ -405,17 +448,17 @@
       "minPlayers": 2,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 120,
+        "min": 60,
         "max": 120
       },
-      "minAge": 12,
+      "minAge": 14,
       "genres": [],
       "mechanics": [],
       "bggId": 317985,
       "yearPublished": 2020,
       "bggUrl": "https://boardgamegeek.com/boardgame/317985",
       "bggRating": 7.9,
-      "complexity": 3.16
+      "complexity": 3.15
     },
     {
       "id": 391163,
@@ -423,8 +466,8 @@
       "minPlayers": 2,
       "maxPlayers": 5,
       "playingTimeMinutes": {
-        "min": 75,
-        "max": 75
+        "min": 40,
+        "max": 60
       },
       "minAge": 10,
       "genres": [],
@@ -477,15 +520,17 @@
       "minPlayers": 1,
       "maxPlayers": 5,
       "playingTimeMinutes": {
-        "min": 90,
-        "max": 90
+        "min": 45,
+        "max": 75
       },
-      "minAge": 10,
+      "minAge": 8,
       "genres": [],
       "mechanics": [],
       "bggId": 361958,
-      "yearPublished": 2023,
-      "bggUrl": "https://boardgamegeek.com/boardgame/361958"
+      "yearPublished": 2024,
+      "bggUrl": "https://boardgamegeek.com/boardgame/361958",
+      "bggRating": 7.4,
+      "complexity": 2.45
     },
     {
       "id": 239100,
@@ -508,8 +553,11 @@
       "name": "Everdell Junior",
       "minPlayers": 1,
       "maxPlayers": 4,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "playingTimeMinutes": {
+        "min": 30,
+        "max": 30
+      },
+      "minAge": 6,
       "genres": [],
       "mechanics": [],
       "bggId": 375852,
@@ -519,25 +567,55 @@
       "complexity": 1.88
     },
     {
-      "id": 306883,
+      "id": 251678,
       "name": "Railroad Ink: Blazing Red Edition",
       "minPlayers": 1,
-      "maxPlayers": 4,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "maxPlayers": 6,
+      "playingTimeMinutes": {
+        "min": 20,
+        "max": 30
+      },
+      "minAge": 8,
       "genres": [],
       "mechanics": [],
-      "bggId": 306883,
-      "yearPublished": 2021,
-      "bggUrl": "https://boardgamegeek.com/boardgame/306883",
+      "bggId": 251678,
+      "yearPublished": 2018,
+      "bggUrl": "https://boardgamegeek.com/boardgame/251678/railroad-ink-blazing-red-edition",
       "displayName": "Railroad Ink: Blazing Red Edition",
       "expansions": [
         {
+          "name": "Arcade Expansion Pack",
+          "bggId": 320731,
+          "bggUrl": "https://boardgamegeek.com/boardgame/320731/railroad-ink-arcade-expansion-pack",
+          "bggRating": 6.9,
+          "yearPublished": 2021,
+          "minPlayers": 1,
+          "maxPlayers": 4,
+          "playingTimeMinutes": {
+            "min": 15,
+            "max": 30
+          },
+          "minAge": 8,
+          "complexity": 2
+        },
+        {
           "name": "Underground Expansion Pack",
           "bggId": 320732,
-          "bggUrl": "https://boardgamegeek.com/boardgame/320732/railroad-ink-underground-expansion-pack"
+          "bggUrl": "https://boardgamegeek.com/boardgame/320732/railroad-ink-underground-expansion-pack",
+          "bggRating": 7.4,
+          "yearPublished": 2021,
+          "minPlayers": 1,
+          "maxPlayers": 4,
+          "playingTimeMinutes": {
+            "min": 15,
+            "max": 30
+          },
+          "minAge": 8,
+          "complexity": 2.5
         }
-      ]
+      ],
+      "bggRating": 7.1,
+      "complexity": 1.47
     },
     {
       "id": 256883,
@@ -563,7 +641,7 @@
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 120,
+        "min": 30,
         "max": 120
       },
       "minAge": 14,
@@ -581,15 +659,17 @@
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 150,
-        "max": 150
+        "min": 60,
+        "max": 90
       },
       "minAge": 12,
       "genres": [],
       "mechanics": [],
       "bggId": 296151,
       "yearPublished": 2020,
-      "bggUrl": "https://boardgamegeek.com/boardgame/296151"
+      "bggUrl": "https://boardgamegeek.com/boardgame/296151",
+      "bggRating": 7.8,
+      "complexity": 3.46
     },
     {
       "id": 359871,
@@ -633,8 +713,8 @@
       "minPlayers": 1,
       "maxPlayers": 5,
       "playingTimeMinutes": {
-        "min": 180,
-        "max": 180
+        "min": 90,
+        "max": 150
       },
       "minAge": 14,
       "genres": [],
@@ -643,7 +723,8 @@
       "yearPublished": 2023,
       "bggUrl": "https://boardgamegeek.com/boardgame/331106",
       "complexity": 2.88,
-      "displayName": "The Witcher: Old World"
+      "displayName": "The Witcher: Old World",
+      "bggRating": 7.9
     },
     {
       "id": 276025,
@@ -767,7 +848,24 @@
       "yearPublished": 2004,
       "bggUrl": "https://boardgamegeek.com/boardgame/10630",
       "bggRating": 7.5,
-      "complexity": 2.27
+      "complexity": 2.27,
+      "expansions": [
+        {
+          "name": "Winter Wars",
+          "bggId": 84406,
+          "bggUrl": "https://boardgamegeek.com/boardgame/84406/memoir-44-winter-wars",
+          "bggRating": 8.2,
+          "yearPublished": 2010,
+          "minPlayers": 2,
+          "maxPlayers": 2,
+          "playingTimeMinutes": {
+            "min": 45,
+            "max": 90
+          },
+          "minAge": 8,
+          "complexity": 2.33
+        }
+      ]
     }
   ]
 }
