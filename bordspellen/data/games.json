@@ -459,17 +459,22 @@
       "complexity": 1.84
     },
     {
-      "id": "het-rode-paleis",
+      "id": 373915,
       "name": "Het Rode Paleis",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 6,
       "playingTimeMinutes": {
         "min": 75,
         "max": 75
       },
       "minAge": 10,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 373915,
+      "yearPublished": 2023,
+      "bggUrl": "https://boardgamegeek.com/boardgame/373915",
+      "bggRating": 7.2,
+      "complexity": 2.2
     },
     {
       "id": 361958,
@@ -651,7 +656,9 @@
       "mechanics": [],
       "bggId": 276025,
       "yearPublished": 2019,
-      "bggUrl": "https://boardgamegeek.com/boardgame/276025"
+      "bggUrl": "https://boardgamegeek.com/boardgame/276025",
+      "bggRating": 7.9,
+      "complexity": 3.92
     },
     {
       "id": 148949,
@@ -707,17 +714,21 @@
       "complexity": 1.92
     },
     {
-      "id": "pixie-queen",
+      "id": 200890,
       "name": "Pixie Queen",
-      "minPlayers": null,
-      "maxPlayers": null,
+      "minPlayers": 2,
+      "maxPlayers": 5,
       "playingTimeMinutes": {
         "min": 120,
         "max": 120
       },
       "minAge": 12,
       "genres": [],
-      "mechanics": []
+      "mechanics": [],
+      "bggId": 200890,
+      "yearPublished": 2017,
+      "bggUrl": "https://boardgamegeek.com/boardgame/200890",
+      "complexity": 3.12
     },
     {
       "id": 45315,
