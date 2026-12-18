@@ -118,7 +118,7 @@
       "minPlayers": 2,
       "maxPlayers": 5,
       "playingTimeMinutes": {
-        "min": 150,
+        "min": 60,
         "max": 150
       },
       "minAge": 12,
@@ -172,7 +172,7 @@
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 150,
+        "min": 80,
         "max": 150
       },
       "minAge": 12,
@@ -190,8 +190,8 @@
       "minPlayers": 1,
       "maxPlayers": 5,
       "playingTimeMinutes": {
-        "min": 90,
-        "max": 90
+        "min": 40,
+        "max": 70
       },
       "minAge": 10,
       "genres": [],
@@ -222,11 +222,11 @@
     },
     {
       "id": 422042,
-      "name": "Theetuin",
+      "name": "Tea Garden",
       "minPlayers": 2,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 120,
+        "min": 90,
         "max": 120
       },
       "minAge": 12,
@@ -236,7 +236,8 @@
       "yearPublished": 2024,
       "bggUrl": "https://boardgamegeek.com/boardgame/422042",
       "bggRating": 7.5,
-      "complexity": 3.09
+      "complexity": 3.09,
+      "displayName": "Theetuin (Tea Garden)"
     },
     {
       "id": 281259,
@@ -280,7 +281,7 @@
       "minPlayers": 2,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 60,
+        "min": 45,
         "max": 60
       },
       "minAge": 10,
@@ -297,8 +298,11 @@
       "name": "The Quest for El Dorado",
       "minPlayers": 2,
       "maxPlayers": 4,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "playingTimeMinutes": {
+        "min": 30,
+        "max": 60
+      },
+      "minAge": 10,
       "genres": [],
       "mechanics": [],
       "bggId": 217372,
@@ -312,8 +316,11 @@
       "name": "Legends of Andor",
       "minPlayers": 1,
       "maxPlayers": 4,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "playingTimeMinutes": {
+        "min": 60,
+        "max": 90
+      },
+      "minAge": 10,
       "genres": [],
       "mechanics": [],
       "bggId": 127398,
@@ -363,8 +370,11 @@
       "name": "Ticket to Ride",
       "minPlayers": 2,
       "maxPlayers": 5,
-      "playingTimeMinutes": null,
-      "minAge": null,
+      "playingTimeMinutes": {
+        "min": 30,
+        "max": 60
+      },
+      "minAge": 8,
       "genres": [],
       "mechanics": [],
       "bggId": 9209,
@@ -498,7 +508,7 @@
     },
     {
       "id": 373915,
-      "name": "Het Rode Paleis",
+      "name": "Alhambra: The Red Palace",
       "minPlayers": 2,
       "maxPlayers": 6,
       "playingTimeMinutes": {
@@ -512,7 +522,8 @@
       "yearPublished": 2023,
       "bggUrl": "https://boardgamegeek.com/boardgame/373915",
       "bggRating": 7.2,
-      "complexity": 2.2
+      "complexity": 2.2,
+      "displayName": "Het Rode Paleis (Alhambra: The Red Palace)"
     },
     {
       "id": 361958,
@@ -546,7 +557,7 @@
       "mechanics": [],
       "bggId": 239100,
       "yearPublished": 2018,
-      "bggUrl": "https://boardgamegeek.com/boardgame/239100"
+      "bggUrl": "https://boardgamegeek.com/boardgame/239100/rise-of-tribes"
     },
     {
       "id": 375852,
@@ -768,10 +779,10 @@
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 90,
-        "max": 90
+        "min": 45,
+        "max": 45
       },
-      "minAge": 10,
+      "minAge": 14,
       "genres": [],
       "mechanics": [],
       "bggId": 199561,
@@ -786,7 +797,7 @@
       "minPlayers": 2,
       "maxPlayers": 5,
       "playingTimeMinutes": {
-        "min": 120,
+        "min": 60,
         "max": 120
       },
       "minAge": 12,
@@ -794,7 +805,7 @@
       "mechanics": [],
       "bggId": 200890,
       "yearPublished": 2017,
-      "bggUrl": "https://boardgamegeek.com/boardgame/200890",
+      "bggUrl": "https://boardgamegeek.com/boardgame/200890/pixie-queen",
       "complexity": 3.12
     },
     {
@@ -803,16 +814,17 @@
       "minPlayers": 2,
       "maxPlayers": 4,
       "playingTimeMinutes": {
-        "min": 180,
-        "max": 180
+        "min": 90,
+        "max": 90
       },
-      "minAge": 14,
+      "minAge": 12,
       "genres": [],
       "mechanics": [],
       "bggId": 45315,
       "yearPublished": 2009,
-      "bggUrl": "https://boardgamegeek.com/boardgame/45315",
-      "complexity": 3.58
+      "bggUrl": "https://boardgamegeek.com/boardgame/45315/dungeon-lords",
+      "complexity": 3.58,
+      "bggRating": 7.3
     },
     {
       "id": 300683,
