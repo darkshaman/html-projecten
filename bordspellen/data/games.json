@@ -111,6 +111,502 @@
       ],
       "bggUrl": "https://boardgamegeek.com/boardgame/391137/galactic-cruise",
       "bggId": 391137
+    },
+    {
+      "id": "terra-mystica",
+      "name": "Terra Mystica",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 150,
+        "max": 150
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "expeditions",
+      "name": "Expeditions",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "seti",
+      "name": "SETI",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 150,
+        "max": 150
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "underwater-cities",
+      "name": "Underwater Cities",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 150,
+        "max": 150
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "reizigers",
+      "name": "Reizigers",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 105,
+        "max": 105
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "wingspan",
+      "name": "Wingspan",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "everdell",
+      "name": "Everdell",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "theetuin",
+      "name": "Theetuin",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 120,
+        "max": 120
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "the-isle-of-cats",
+      "name": "The Isle of Cats",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 8,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "everdell-farshore",
+      "name": "Everdell Farshore",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "botanicus",
+      "name": "Botanicus",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 60,
+        "max": 60
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "the-quest-for-el-dorado",
+      "name": "The Quest for El Dorado",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "legends-of-andor",
+      "name": "Legends of Andor",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "mycelia",
+      "name": "Mycelia",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "gloomies",
+      "name": "Gloomies",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "ticket-to-ride",
+      "name": "Ticket to Ride",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "railroad-ink-yellow-edition-arcade",
+      "name": "Railroad Ink: Yellow Edition + Arcade",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "it-s-a-wonderful-kingdom",
+      "name": "It's a Wonderful Kingdom",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 60,
+        "max": 60
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "beyond-the-sun",
+      "name": "Beyond the Sun",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 120,
+        "max": 120
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "forest-shuffle",
+      "name": "Forest Shuffle",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 75,
+        "max": 75
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "cascadia",
+      "name": "Cascadia",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 60,
+        "max": 60
+      },
+      "minAge": 8,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "het-rode-paleis",
+      "name": "Het Rode Paleis",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 75,
+        "max": 75
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "maple-valley",
+      "name": "Maple Valley",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "rise-of-tribes",
+      "name": "Rise of Tribes",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 120,
+        "max": 120
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "everdell-junior",
+      "name": "Everdell Junior",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "railroad-ink-red-edition-underground",
+      "name": "Railroad Ink: Red Edition + Underground",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": null,
+      "minAge": null,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "comanauts",
+      "name": "Comanauts",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 150,
+        "max": 150
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "hand-of-fate",
+      "name": "Hand of Fate",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 120,
+        "max": 120
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "burggraven",
+      "name": "Burggraven",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 150,
+        "max": 150
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "arcs",
+      "name": "Arcs",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 150,
+        "max": 150
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "age-of-innovation",
+      "name": "Age of Innovation",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 180,
+        "max": 180
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "the-witcher",
+      "name": "The Witcher",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 180,
+        "max": 180
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "maracaibo",
+      "name": "Maracaibo",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 180,
+        "max": 180
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "founders",
+      "name": "Founders",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 150,
+        "max": 150
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "sagrada",
+      "name": "Sagrada",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "pixie-queen",
+      "name": "Pixie Queen",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 120,
+        "max": 120
+      },
+      "minAge": 12,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "dungeon-lords",
+      "name": "Dungeon Lords",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 180,
+        "max": 180
+      },
+      "minAge": 14,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "meeple-land",
+      "name": "Meeple Land",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
+    },
+    {
+      "id": "memoir-44",
+      "name": "Memoir '44",
+      "minPlayers": null,
+      "maxPlayers": null,
+      "playingTimeMinutes": {
+        "min": 90,
+        "max": 90
+      },
+      "minAge": 10,
+      "genres": [],
+      "mechanics": []
     }
   ]
 }
