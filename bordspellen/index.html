@@ -195,11 +195,11 @@
       return '<article class="game">' +
         '<div class="game-top"><div><h2>' + escapeHtml(g.name) + '</h2><div class="year">' + escapeHtml(g.yearPublished || "Jaar onbekend") + '</div></div>' +
         '<div class="rating">★ ' + (Number.isFinite(g.bggRating) ? fmt(g.bggRating) : "—") + '<br><small>BGG-score</small></div></div>' +
-        '<div class="facts"><span>♟ ' + g.minPlayers + '–' + g.maxPlayers + ' spelers</span><span>◷ ' + timeText + '</span><span>⌂ Vanaf ' + (g.minAge || "—") + ' jaar</span>' +
+        '<div class="facts"><span>♟ ' + (Number.isFinite(g.minPlayers) && Number.isFinite(g.maxPlayers) ? g.minPlayers + '–' + g.maxPlayers + ' spelers' : 'Aantal spelers onbekend') + '</span><span>◷ ' + timeText + '</span><span>⌂ Vanaf ' + (g.minAge || "—") + ' jaar</span>' +
         (Number.isFinite(g.complexity) ? '<span>◆ Gewicht ' + fmt(g.complexity) + '/5</span>' : '') + '</div>' +
         '<div class="tags">' + genres + '</div>' +
         (mechanics ? '<p class="mechanics">' + mechanics + '</p>' : '') +
-        '<div class="game-footer"><span>BGG #'+ escapeHtml(g.bggId || g.id || "—") + '</span><a class="bgg" href="' + escapeHtml(g.bggUrl || "#") + '" target="_blank" rel="noopener noreferrer">Bekijk op BGG ↗</a></div>' +
+        '<div class="game-footer"><span>' + (g.bggId ? 'BGG #' + escapeHtml(g.bggId) : 'BGG-gegevens nog aan te vullen') + '</span>' + (g.bggUrl ? '<a class="bgg" href="' + escapeHtml(g.bggUrl) + '" target="_blank" rel="noopener noreferrer">Bekijk op BGG ↗</a>' : '') + '</div>' +
         '</article>';
     }
 
