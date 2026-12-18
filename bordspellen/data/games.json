@@ -362,7 +362,7 @@
     },
     {
       "id": 306882,
-      "name": "Railroad Ink: Yellow Edition + Arcade",
+      "name": "Railroad Ink Challenge: Shining Yellow Edition",
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": null,
@@ -371,7 +371,15 @@
       "mechanics": [],
       "bggId": 306882,
       "yearPublished": 2021,
-      "bggUrl": "https://boardgamegeek.com/boardgame/306882"
+      "bggUrl": "https://boardgamegeek.com/boardgame/306882",
+      "displayName": "Railroad Ink Challenge: Shining Yellow Edition",
+      "expansions": [
+        {
+          "name": "Arcade Expansion Pack",
+          "bggId": 320731,
+          "bggUrl": "https://boardgamegeek.com/boardgame/320731/railroad-ink-arcade-expansion-pack"
+        }
+      ]
     },
     {
       "id": 327711,
@@ -512,7 +520,7 @@
     },
     {
       "id": 306883,
-      "name": "Railroad Ink: Red Edition + Underground",
+      "name": "Railroad Ink: Blazing Red Edition",
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTimeMinutes": null,
@@ -521,7 +529,15 @@
       "mechanics": [],
       "bggId": 306883,
       "yearPublished": 2021,
-      "bggUrl": "https://boardgamegeek.com/boardgame/306883"
+      "bggUrl": "https://boardgamegeek.com/boardgame/306883",
+      "displayName": "Railroad Ink: Blazing Red Edition",
+      "expansions": [
+        {
+          "name": "Underground Expansion Pack",
+          "bggId": 320732,
+          "bggUrl": "https://boardgamegeek.com/boardgame/320732/railroad-ink-underground-expansion-pack"
+        }
+      ]
     },
     {
       "id": 256883,
