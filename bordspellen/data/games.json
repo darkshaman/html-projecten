@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "BoardGameGeek",
-  "sourceNote": "BGG-metadata, ratings en complexiteit zijn momentopnames van 18 december 2026; waarden kunnen wijzigen. Speelduur en minimumleeftijd zijn aangevuld met BGG-gegevens waar beschikbaar.",
+  "sourceNote": "BGG-ratings, metadata en complexiteit zijn momentopnames van 19 december 2026; waarden kunnen wijzigen. Speelduur en minimumleeftijd zijn aangevuld met BGG-gegevens waar beschikbaar.",
   "games": [
     {
       "id": 312484,
@@ -544,7 +544,7 @@
       "complexity": 2.45
     },
     {
-      "id": 239100,
+      "id": 202583,
       "name": "Rise of Tribes",
       "minPlayers": 2,
       "maxPlayers": 4,
@@ -555,9 +555,11 @@
       "minAge": 10,
       "genres": [],
       "mechanics": [],
-      "bggId": 239100,
+      "bggId": 202583,
       "yearPublished": 2018,
-      "bggUrl": "https://boardgamegeek.com/boardgame/239100/rise-of-tribes"
+      "bggUrl": "https://boardgamegeek.com/boardgame/202583/rise-of-tribes",
+      "bggRating": 7.1,
+      "complexity": 2.21
     },
     {
       "id": 375852,
@@ -806,7 +808,8 @@
       "bggId": 200890,
       "yearPublished": 2017,
       "bggUrl": "https://boardgamegeek.com/boardgame/200890/pixie-queen",
-      "complexity": 3.12
+      "complexity": 3.12,
+      "bggRating": 7.1
     },
     {
       "id": 45315,
