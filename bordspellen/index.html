@@ -96,7 +96,7 @@
       <div class="filter-grid">
         <div class="search-field">
           <label for="search">Zoeken</label>
-          <input id="search" type="search" placeholder="Zoek op naam, genre of mechanisme…">
+          <input id="search" type="search" placeholder="Zoek op naam of mechanisme…">
         </div>
         <div>
           <label for="players">Aantal spelers</label>
@@ -108,8 +108,15 @@
           </select>
         </div>
         <div>
-          <label for="genre">Genre</label>
-          <select id="genre"><option value="">Alle genres</option></select>
+          <label for="age">Leeftijd</label>
+          <select id="age">
+            <option value="">Alle leeftijden</option>
+            <option value="6">6 jaar en ouder</option>
+            <option value="8">8 jaar en ouder</option>
+            <option value="10">10 jaar en ouder</option>
+            <option value="12">12 jaar en ouder</option>
+            <option value="14">14 jaar en ouder</option>
+          </select>
         </div>
         <div>
           <label for="max-time">Max. speelduur</label>
@@ -146,12 +153,6 @@
     const $ = (id) => document.getElementById(id);
     const fmt = (n) => Number(n).toFixed(1).replace(".", ",");
 
-    function fillGenres() {
-      const genres = [...new Set(games.flatMap(g => g.genres || []))].sort((a,b) => a.localeCompare(b, "nl"));
-      $("genre").innerHTML = '<option value="">Alle genres</option>' +
-        genres.map(g => '<option value="' + escapeHtml(g) + '">' + escapeHtml(g) + '</option>').join("");
-    }
-
     function escapeHtml(value) {
       return String(value ?? "").replace(/[&<>"']/g, c => ({
         "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
@@ -169,7 +170,7 @@
     function getFilteredGames() {
       const q = $("search").value.trim().toLocaleLowerCase("nl");
       const players = Number($("players").value);
-      const genre = $("genre").value;
+      const age = Number($("age").value);
       const maxTime = Number($("max-time").value);
       const sort = $("sort").value;
       const result = games.filter(g => {
@@ -177,7 +178,7 @@
         const time = g.playingTimeMinutes?.max ?? g.playingTimeMinutes?.min ?? 0;
         return (!q || haystack.includes(q)) &&
           (!players || (g.minPlayers <= players && g.maxPlayers >= players)) &&
-          (!genre || (g.genres || []).includes(genre)) &&
+          (!age || (Number.isFinite(g.minAge) && g.minAge <= age)) &&
           (!maxTime || time <= maxTime);
       });
       result.sort((a,b) => {
@@ -223,7 +224,7 @@
         if (!response.ok) throw new Error("JSON-bestand niet gevonden (" + response.status + ")");
         const data = await response.json();
         games = Array.isArray(data.games) ? data.games : [];
-        fillGenres(); renderStats(); render();
+        renderStats(); render();
       } catch (error) {
         $("collection-count").textContent = "Laden mislukt";
         $("games").innerHTML = '<div class="error" style="grid-column:1/-1">De collectie kon niet worden geladen. Controleer of <code>data/games.json</code> bestaat en of je de pagina via GitHub Pages of een lokale webserver opent.<br><br>' + escapeHtml(error.message) + '</div>';
@@ -231,11 +232,11 @@
       }
     }
 
-    ["search","players","genre","max-time","sort"].forEach(id => {
+    ["search","players","age","max-time","sort"].forEach(id => {
       $(id).addEventListener(id === "search" ? "input" : "change", render);
     });
     $("reset").addEventListener("click", () => {
-      $("search").value = ""; $("players").value = ""; $("genre").value = "";
+      $("search").value = ""; $("players").value = ""; $("age").value = "";
       $("max-time").value = ""; $("sort").value = "rating"; render();
     });
     init();
