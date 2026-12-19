@@ -486,7 +486,54 @@
       "yearPublished": 2023,
       "bggUrl": "https://boardgamegeek.com/boardgame/391163",
       "bggRating": 7.7,
-      "complexity": 2.23
+      "complexity": 2.23,
+      "expansions": [
+        {
+          "name": "Forest Shuffle: Alpine",
+          "bggId": 412576,
+          "bggUrl": "https://boardgamegeek.com/boardgame/412576/forest-shuffle-alpine",
+          "bggRating": 8.2,
+          "yearPublished": 2024,
+          "minPlayers": 2,
+          "maxPlayers": 5,
+          "playingTimeMinutes": {
+            "min": 60,
+            "max": 60
+          },
+          "minAge": 10,
+          "complexity": 2.14
+        },
+        {
+          "name": "Forest Shuffle: Woodland Edge",
+          "bggId": 424129,
+          "bggUrl": "https://boardgamegeek.com/boardgame/424129/forest-shuffle-woodland-edge",
+          "bggRating": 8.1,
+          "yearPublished": 2024,
+          "minPlayers": 2,
+          "maxPlayers": 5,
+          "playingTimeMinutes": {
+            "min": 60,
+            "max": 60
+          },
+          "minAge": 10,
+          "complexity": 2.12
+        },
+        {
+          "name": "Forest Shuffle: Exploration",
+          "bggId": 438231,
+          "bggUrl": "https://boardgamegeek.com/boardgame/438231/forest-shuffle-exploration",
+          "bggRating": 7.7,
+          "yearPublished": 2025,
+          "minPlayers": 1,
+          "maxPlayers": 5,
+          "playingTimeMinutes": {
+            "min": 60,
+            "max": 60
+          },
+          "minAge": 10,
+          "complexity": 2.21
+        }
+      ]
     },
     {
       "id": 295947,
@@ -881,6 +928,90 @@
           "complexity": 2.33
         }
       ]
+    },
+    {
+      "id": 411875,
+      "name": "Pixies",
+      "displayName": "Pixies",
+      "yearPublished": 2024,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTimeMinutes": {
+        "min": 30,
+        "max": 30
+      },
+      "minAge": 8,
+      "bggRating": 7.1,
+      "complexity": 1.24,
+      "genres": [
+        "Dieren",
+        "Kaartspel",
+        "Getallen"
+      ],
+      "mechanics": [
+        "Open drafting",
+        "Set collection",
+        "Connections",
+        "Score-and-reset"
+      ],
+      "bggUrl": "https://boardgamegeek.com/boardgame/411875/pixies",
+      "bggId": 411875
+    },
+    {
+      "id": 147020,
+      "name": "Star Realms",
+      "displayName": "Star Realms",
+      "yearPublished": 2014,
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "playingTimeMinutes": {
+        "min": 20,
+        "max": 20
+      },
+      "minAge": 12,
+      "bggRating": 7.5,
+      "complexity": 1.91,
+      "genres": [
+        "Kaartspel",
+        "Gevecht",
+        "Sciencefiction"
+      ],
+      "mechanics": [
+        "Deckbuilding",
+        "Delayed purchase",
+        "Hand management",
+        "Income",
+        "Multi-use cards",
+        "Take that"
+      ],
+      "bggUrl": "https://boardgamegeek.com/boardgame/147020/star-realms",
+      "bggId": 147020
+    },
+    {
+      "id": 295490,
+      "name": "Dodo",
+      "displayName": "Dodo",
+      "yearPublished": 2020,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTimeMinutes": {
+        "min": 10,
+        "max": 10
+      },
+      "minAge": 6,
+      "bggRating": 6.5,
+      "complexity": 1.04,
+      "genres": [
+        "Kinderspel",
+        "Behendigheid"
+      ],
+      "mechanics": [
+        "Coöperatief",
+        "Geheugen",
+        "Real-time"
+      ],
+      "bggUrl": "https://boardgamegeek.com/boardgame/295490/dodo",
+      "bggId": 295490
     }
   ]
 }
